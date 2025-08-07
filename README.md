@@ -64,6 +64,3 @@ cd frontend
 npm start
 
 
-
-## 📦 Folder Structure (Simplified)
-
